@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/edtProCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mã hàng hoá"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/edtProName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tên hàng hoá"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/edtProQty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Số lượng ban đầu"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edtProPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Số lượng hiện tại"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edtProDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mô tả (nếu có)"
+            android:inputType="textMultiLine" />
+
+    </LinearLayout>
+</ScrollView>
