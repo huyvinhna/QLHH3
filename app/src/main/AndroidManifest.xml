@@ -15,7 +15,7 @@
 
         <!-- Activity chính -->
         <activity
-            android:name=".ui.MainActivity"
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -23,9 +23,13 @@
             </intent-filter>
         </activity>
 
-        <!-- Activity quản lý loại hàng -->
+
         <activity android:name=".ui.CategoryActivity" />
         <activity android:name=".ui.ProductActivity" />
+        <activity android:name=".ui.ProductsGroupedActivity" />
+        <activity android:name=".ui.LowStockActivity" />
+
+
 
 
     </application>

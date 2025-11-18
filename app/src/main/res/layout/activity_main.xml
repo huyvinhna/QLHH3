@@ -18,4 +18,20 @@
         android:text="QUẢN LÝ LOẠI HÀNG "
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnProductsByCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HÀNG HÓA THEO LOẠI"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnLowStock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HÀNG SẮP HẾT "
+        android:layout_marginTop="8dp" />
+
+
 </LinearLayout>

@@ -23,6 +23,17 @@
             android:hint="Tên hàng hoá"
             android:inputType="text" />
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loại hàng"
+            android:layout_marginTop="8dp" />
+
+        <Spinner
+            android:id="@+id/spnCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
         <EditText
             android:id="@+id/edtProQty"
             android:layout_width="match_parent"
